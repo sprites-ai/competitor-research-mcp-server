@@ -3,7 +3,7 @@
   "name": "ai.sprites/competitor-research",
   "title": "Competitor Research by Sprites",
   "description": "Competitor intelligence for AI agents: rivals' live ads, keywords, backlinks and AI citations.",
-  "version": "1.0.1",
+  "version": "1.1.0",
   "websiteUrl": "https://www.sprites.ai/mcp/competitor-research",
   "repository": {
     "url": "https://github.com/sprites-ai/competitor-research-mcp-server",
@@ -22,6 +22,17 @@
     {
       "type": "streamable-http",
       "url": "https://mcp.sprites.ai/mcp"
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/sprites-ai/competitor-research-mcp-server/releases/download/v1.1.0/competitor-research-mcp-server-1.1.0.mcpb",
+      "version": "1.1.0",
+      "fileSha256": "ce8881da1e75c97f3d715eaf3a0fe635b01e0d2ecce41f5a0346de9717148f1a",
+      "transport": {
+        "type": "stdio"
+      }
     }
   ]
 }
